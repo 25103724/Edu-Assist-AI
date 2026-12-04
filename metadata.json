@@ -1,0 +1,6 @@
+{
+  "name": "EduAssist AI",
+  "description": "An AI-powered student learning assistant supporting SDG 4: Quality Education with interactive tutoring, topic guides, practice quizzes, and step-by-step explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
